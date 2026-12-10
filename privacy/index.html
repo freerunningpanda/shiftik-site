@@ -28,18 +28,18 @@
     <!-- ─── English ─────────────────────────────────────────────── -->
     <article id="en" lang="en">
       <h1>Shiftik — Privacy Policy</h1>
-      <p class="date">Effective date: November 21, 2026</p>
+      <p class="date">Effective date: December 10, 2026</p>
 
       <p>Shiftik (“the app”) is a shift calendar with alarms and pay calculation, developed by AlexPanda, an
         independent developer (“we”, “us”). This policy explains what data the app handles and how. It applies to the
-        app in Google Play and in RuStore.</p>
+        app in Google Play, in RuStore and in the App Store (iPhone).</p>
 
       <div class="summary">
         <strong>In short</strong>
         <ul>
           <li>Your schedule, shifts, notes and pay settings stay on your device. We never receive them.</li>
-          <li>In the Google Play version, crash reports are sent only if you allow it, and they never include your schedule or pay. The RuStore version has no crash reports.</li>
-          <li>In the Google Play version, Shiftik PRO is an optional one-time purchase through Google Play; we never see your card details. The RuStore version has no purchases yet.</li>
+          <li>In the Google Play and App Store versions, crash reports are sent only if you allow it, and they never include your schedule or pay. The RuStore version has no crash reports.</li>
+          <li>In the Google Play version, Shiftik PRO is an optional one-time purchase through Google Play; we never see your card details. The RuStore and App Store versions have no purchases yet.</li>
           <li>No account, no ads, no tracking, and we never sell data.</li>
         </ul>
       </div>
@@ -53,16 +53,17 @@
         <li>alarm and reminder settings;</li>
         <li>app settings.</li>
       </ul>
-      <p>Some of this may be sensitive, such as your pay and sick days. It is kept in the app’s private storage, which Android protects from other apps. Hours and earnings are calculated on your device. None of it is sent to us or to anyone else, and we have no way to access it.</p>
-      <p><strong>Home screen widgets.</strong> If you add a Shiftik widget to your home screen, it shows your upcoming shifts there, so anyone who sees your home screen can see them. The widget’s data is kept in the app’s private storage.</p>
+      <p>Some of this may be sensitive, such as your pay and sick days. It is kept in the app’s private storage, which Android or iOS protects from other apps. Hours and earnings are calculated on your device. None of it is sent to us or to anyone else, and we have no way to access it.</p>
+      <p><strong>Home screen widgets.</strong> If you add a Shiftik widget to your home screen, it shows your upcoming shifts there, so anyone who sees your home screen can see them. The widget’s data is kept in the app’s private storage; on iPhone, in storage shared only between the app and its widget (an App Group).</p>
+      <p><strong>Alarms on the lock screen.</strong> An alarm before a shift shows the shift name and time on the lock screen; on iPhone, a snoozed alarm also shows its countdown there and in the Dynamic Island. Anyone who sees your phone can see them.</p>
 
-      <h2>2. Crash reports (optional, Google Play version only)</h2>
-      <p>This section applies only to the app from Google Play. The RuStore version has no crash reports.</p>
+      <h2>2. Crash reports (optional, Google Play and App Store versions)</h2>
+      <p>This section applies to the app from Google Play and from the App Store. The RuStore version has no crash reports.</p>
       <p>On first launch, the app asks whether you want to send crash reports. Nothing is sent until you agree. If you agree, then when the app crashes or hits an error, it sends a technical report through Firebase Crashlytics, a service provided by Google.</p>
       <p>A report contains:</p>
       <ul>
         <li>the type of the error and the place in the code where it happened (the text of the error is not sent, because it may contain your data);</li>
-        <li>device model, Android version, processor type, amount of memory and free storage;</li>
+        <li>device model, system version (Android or iOS), processor type, amount of memory and free storage;</li>
         <li>app version and the store it came from;</li>
         <li>random identifiers created by Firebase (Crashlytics installation ID, Firebase installation ID, session ID).</li>
       </ul>
@@ -72,15 +73,18 @@
       <h2>3. Purchases</h2>
       <p><strong>Google Play version.</strong> The Google Play version offers Shiftik PRO as an optional one-time purchase. Payment is made and processed by Google Play under Google’s terms; we never receive your card or payment details. To turn PRO on, the app asks Google Play on your device whether your Google account owns the purchase; it does not send this information or your schedule and pay data anywhere. Google gives us information about each order, such as the order number, product, price, country and date, which we use only for refunds and support requests. More about Google Play payments: <a href="https://payments.google.com/legaldocument?family=0.privacynotice">Google Payments Privacy Notice</a>.</p>
       <p><strong>RuStore version.</strong> The RuStore version has no purchases yet. If we add them, we will update this policy before releasing that version and describe how payment works and what data it involves.</p>
+      <p><strong>App Store version.</strong> The App Store version has no purchases yet. If we add them, they will go through Apple’s In-App Purchase, and we will update this policy before releasing that version.</p>
 
       <h2>4. Timesheets and backups</h2>
       <p>Your schedule and pay data leave the device only in the cases below, and only by your choice.</p>
       <ul>
-        <li><strong>Timesheet and backup files.</strong> CSV timesheets and backup files are created only when you ask for them. You decide where to save them or which app to share them with, using the Android save and share windows. To restore a backup, the app opens the Android file picker and gets access only to the file you choose. These files are not encrypted: anyone who has the file can read it. They are not sent to us.</li>
+        <li><strong>Timesheet and backup files.</strong> CSV timesheets and backup files are created only when you ask for them. You decide where to save them or which app to share them with, using the system save and share windows (on iPhone, the Files app and the share sheet). To restore a backup, the app opens the system file picker and gets access only to the file you choose. These files are not encrypted: anyone who has the file can read it. They are not sent to us.</li>
         <li><strong>Android backup.</strong> If backup to your Google account is turned on in your Android settings, Android may include your schedule and pay data in your device backup, so that you can restore it on a new phone. Settings that belong to one phone, such as your answer about crash reports, are not included. Google stores this backup in your Google account under Google’s terms; we cannot access it. You can turn backup off in your Android settings.</li>
+        <li><strong>iPhone backup.</strong> If iCloud Backup is turned on, or you back up your iPhone to a computer, iOS includes the app’s data in the device backup: your schedule, pay data and app settings, including your answer about crash reports. This lets you restore them on a new iPhone. Apple stores iCloud backups in your Apple Account under Apple’s terms; we cannot access them. You can turn iCloud Backup off in iPhone Settings → your name → iCloud → iCloud Backup.</li>
       </ul>
 
       <h2>5. Permissions</h2>
+      <p>On Android:</p>
       <ul>
         <li><strong>Notifications</strong> — to ring alarms before shifts and to show reminders the evening before.</li>
         <li><strong>Alarms &amp; reminders</strong> (exact alarms) — so that alarms ring exactly on time. On Android 13 and later it is granted when you install the app; on Android 12 you can turn it off in Android settings.</li>
@@ -90,6 +94,12 @@
         <li><strong>Network state</strong> — only in the Google Play version, for crash reports.</li>
         <li><strong>Google Play billing</strong> — only in the Google Play version, to buy Shiftik PRO.</li>
       </ul>
+      <p>On iPhone:</p>
+      <ul>
+        <li><strong>Alarms</strong> — to ring a system alarm before shifts, also in silent mode and with Focus on.</li>
+        <li><strong>Notifications</strong> (time sensitive) — to show reminders the evening before.</li>
+      </ul>
+      <p>You can turn these off in iPhone Settings → Apps → Shiftik. The iPhone version goes online only to send crash reports, if you allowed them.</p>
       <p>The app does not request access to your location, contacts, calendar, camera, microphone, photos or files.</p>
 
       <h2>6. What we don’t do</h2>
@@ -102,12 +112,12 @@
 
       <h2>7. How long data is kept and how to delete it</h2>
       <ul>
-        <li><strong>Data on your device</strong> stays until you delete it. In the app you can change or reset single days, delete pay rates and remove shift types. To delete everything, clear the app’s data in Android settings (Apps → Shiftik → Storage → Clear data) or uninstall the app. Files you saved or shared stay where they are. Android backups in your Google account are kept and deleted according to Google’s rules; you can manage them in your Google account.</li>
-        <li><strong>Crash reports</strong> (Google Play version) are deleted automatically after 90 days. You can ask us to delete them sooner by email. Reports contain only random identifiers and are not linked to your name, so we may be unable to find the ones that came from your device.</li>
+        <li><strong>Data on your device</strong> stays until you delete it. In the app you can change or reset single days, delete pay rates and remove shift types. To delete everything on Android, clear the app’s data in Android settings (Apps → Shiftik → Storage → Clear data) or uninstall the app. On iPhone, delete the app (touch and hold its icon → Remove App → Delete App); this also deletes the widget’s data. Files you saved or shared stay where they are. Android backups in your Google account are kept and deleted according to Google’s rules; you can manage them in your Google account. iCloud backups are kept and deleted according to Apple’s rules; you can manage them in iPhone Settings.</li>
+        <li><strong>Crash reports</strong> (Google Play and App Store versions) are deleted automatically after 90 days. You can ask us to delete them sooner by email. Reports contain only random identifiers and are not linked to your name, so we may be unable to find the ones that came from your device.</li>
       </ul>
 
       <h2>8. Security</h2>
-      <p>Data on your device is kept in the app’s private storage, protected by Android. Crash reports are sent over an encrypted connection (HTTPS). Our access to the crash report console is protected by two-factor authentication. We recommend setting a screen lock on your phone: anyone who can unlock it can open the app and see your schedule and pay.</p>
+      <p>Data on your device is kept in the app’s private storage, protected by Android or iOS. Crash reports are sent over an encrypted connection (HTTPS). Our access to the crash report console is protected by two-factor authentication. We recommend setting a screen lock on your phone: anyone who can unlock it can open the app and see your schedule and pay.</p>
 
       <h2>9. Children</h2>
       <p>The app is intended for adults who work in shifts and is not directed at children under 13. We do not knowingly collect personal data from children.</p>
@@ -127,18 +137,18 @@
     <!-- ─── Русский ─────────────────────────────────────────────── -->
     <article id="ru" lang="ru">
       <h1>Шифтик — Политика конфиденциальности</h1>
-      <p class="date">Дата вступления в силу: 21 ноября 2026 года</p>
+      <p class="date">Дата вступления в силу: 10 декабря 2026 года</p>
 
       <p>Шифтик (по-английски Shiftik, «приложение») — календарь смен с будильниками и расчётом заработка. Разработчик —
         AlexPanda, частный разработчик («мы»). Эта политика объясняет, какие данные обрабатывает приложение и как. Она
-        действует для приложения в Google Play и в RuStore.</p>
+        действует для приложения в Google Play, в RuStore и в App Store (iPhone).</p>
 
       <div class="summary">
         <strong>Коротко</strong>
         <ul>
           <li>Ваш график, смены, заметки и настройки оплаты хранятся только на вашем устройстве. Мы их никогда не получаем.</li>
-          <li>В версии из Google Play отчёты о сбоях отправляются, только если вы разрешили, и в них никогда нет вашего графика и заработка. В версии из RuStore отчётов о сбоях нет.</li>
-          <li>В версии из Google Play можно по желанию купить Шифтик PRO через Google Play; данных вашей карты мы не видим. В версии из RuStore покупок пока нет.</li>
+          <li>В версиях из Google Play и App Store отчёты о сбоях отправляются, только если вы разрешили, и в них никогда нет вашего графика и заработка. В версии из RuStore отчётов о сбоях нет.</li>
+          <li>В версии из Google Play можно по желанию купить Шифтик PRO через Google Play; данных вашей карты мы не видим. В версиях из RuStore и App Store покупок пока нет.</li>
           <li>Без аккаунта, без рекламы, без слежки, и мы никогда не продаём данные.</li>
         </ul>
       </div>
@@ -152,16 +162,17 @@
         <li>настройки будильников и напоминаний;</li>
         <li>настройки приложения.</li>
       </ul>
-      <p>Часть этих сведений может быть личной, например заработок и больничные. Они хранятся в закрытом хранилище приложения, которое Android защищает от других приложений. Часы и заработок считаются на устройстве. Ничего из этого не передаётся ни нам, ни кому-либо ещё, и у нас нет доступа к этим данным.</p>
-      <p><strong>Виджеты на главном экране.</strong> Если добавить виджет Шифтика на главный экран, на нём будут видны ближайшие смены — их увидит любой, кто видит ваш экран. Данные виджета хранятся в закрытом хранилище приложения.</p>
+      <p>Часть этих сведений может быть личной, например заработок и больничные. Они хранятся в закрытом хранилище приложения, которое Android или iOS защищает от других приложений. Часы и заработок считаются на устройстве. Ничего из этого не передаётся ни нам, ни кому-либо ещё, и у нас нет доступа к этим данным.</p>
+      <p><strong>Виджеты на главном экране.</strong> Если добавить виджет Шифтика на главный экран, на нём будут видны ближайшие смены — их увидит любой, кто видит ваш экран. Данные виджета хранятся в закрытом хранилище приложения; на iPhone — в хранилище, общем только для приложения и его виджета (App Group).</p>
+      <p><strong>Будильники на заблокированном экране.</strong> Будильник перед сменой показывает название и время смены на заблокированном экране; на iPhone отложенный будильник показывает там и в Dynamic Island ещё и отсчёт. Их увидит любой, кто видит ваш телефон.</p>
 
-      <h2>2. Отчёты о сбоях (по желанию, только в версии из Google Play)</h2>
-      <p>Этот раздел касается только приложения из Google Play. В версии из RuStore отчётов о сбоях нет.</p>
+      <h2>2. Отчёты о сбоях (по желанию, в версиях из Google Play и App Store)</h2>
+      <p>Этот раздел касается приложения из Google Play и из App Store. В версии из RuStore отчётов о сбоях нет.</p>
       <p>При первом запуске приложение спрашивает, согласны ли вы отправлять отчёты о сбоях. До вашего согласия ничего не отправляется. Если вы согласились, то при сбое или ошибке приложение отправит технический отчёт через Firebase Crashlytics — сервис компании Google.</p>
       <p>В отчёте есть:</p>
       <ul>
         <li>тип ошибки и место в коде, где она произошла (текст ошибки не отправляется: в нём могут быть ваши данные);</li>
-        <li>модель устройства, версия Android, тип процессора, объём памяти и свободного места;</li>
+        <li>модель устройства, версия системы (Android или iOS), тип процессора, объём памяти и свободного места;</li>
         <li>версия приложения и магазин, из которого оно установлено;</li>
         <li>случайные идентификаторы, которые создаёт Firebase (идентификатор установки Crashlytics, идентификатор установки Firebase, идентификатор сеанса).</li>
       </ul>
@@ -171,15 +182,18 @@
       <h2>3. Покупки</h2>
       <p><strong>Версия из Google Play.</strong> В версии из Google Play можно по желанию купить Шифтик PRO — разовая покупка. Оплату принимает и проводит Google Play по правилам Google; данные вашей карты и платежа мы не получаем. Чтобы включить PRO, приложение спрашивает Google Play на вашем телефоне, есть ли покупка в вашем аккаунте Google; эти сведения, как и ваш график и данные об оплате, никуда не отправляются. Google передаёт нам сведения о заказе — номер, товар, цену, страну и дату; мы используем их только для возвратов и ответов на обращения. Подробнее о платежах Google Play: <a href="https://payments.google.com/legaldocument?family=0.privacynotice">уведомление о конфиденциальности Google Payments</a>.</p>
       <p><strong>Версия из RuStore.</strong> В версии из RuStore покупок пока нет. Если они появятся, мы обновим эту политику до выхода такой версии и опишем, как проходит оплата и какие данные в ней участвуют.</p>
+      <p><strong>Версия из App Store.</strong> В версии из App Store покупок пока нет. Если они появятся, то через встроенные покупки Apple, и мы обновим эту политику до выхода такой версии.</p>
 
       <h2>4. Табель и резервные копии</h2>
       <p>Ваш график и данные об оплате покидают устройство только в случаях ниже и только по вашему решению.</p>
       <ul>
-        <li><strong>Файлы табеля и резервной копии.</strong> Табель в CSV и файлы резервной копии создаются только по вашей команде. Вы сами решаете, куда их сохранить или в какое приложение отправить, — через системные окна Android «Сохранить» и «Поделиться». Чтобы восстановить копию, приложение открывает системное окно выбора файла и получает доступ только к выбранному вами файлу. Эти файлы не зашифрованы: их может прочитать любой, у кого есть файл. Нам они не передаются.</li>
+        <li><strong>Файлы табеля и резервной копии.</strong> Табель в CSV и файлы резервной копии создаются только по вашей команде. Вы сами решаете, куда их сохранить или в какое приложение отправить, — через системные окна «Сохранить» и «Поделиться» (на iPhone — приложение «Файлы» и окно «Поделиться»). Чтобы восстановить копию, приложение открывает системное окно выбора файла и получает доступ только к выбранному вами файлу. Эти файлы не зашифрованы: их может прочитать любой, у кого есть файл. Нам они не передаются.</li>
         <li><strong>Резервное копирование Android.</strong> Если в настройках Android включено резервное копирование в аккаунт Google, Android может включать ваш график и данные об оплате в резервную копию устройства, чтобы вы могли восстановить их на новом телефоне. Настройки, которые относятся к одному телефону, например ответ про отчёты о сбоях, в копию не входят. Эту копию хранит Google в вашем аккаунте по своим правилам; у нас к ней доступа нет. Отключить резервное копирование можно в настройках Android.</li>
+        <li><strong>Резервное копирование iPhone.</strong> Если включена «Резервная копия в iCloud» или вы делаете копию iPhone на компьютере, iOS включает данные приложения в копию устройства: ваш график, данные об оплате и настройки приложения, в том числе ответ про отчёты о сбоях. Так их можно восстановить на новом iPhone. Копии в iCloud хранит Apple в вашем Аккаунте Apple по своим правилам; у нас к ним доступа нет. Отключить копирование можно в «Настройках» iPhone → ваше имя → iCloud → «Резервная копия в iCloud».</li>
       </ul>
 
       <h2>5. Разрешения</h2>
+      <p>На Android:</p>
       <ul>
         <li><strong>Уведомления</strong> — чтобы звонили будильники перед сменами и приходили напоминания накануне вечером.</li>
         <li><strong>Будильники и напоминания</strong> (точные будильники) — чтобы будильник звонил точно вовремя. На Android 13 и новее разрешение выдаётся при установке; на Android 12 его можно выключить в настройках Android.</li>
@@ -189,6 +203,12 @@
         <li><strong>Состояние сети</strong> — только в версии из Google Play, для отчётов о сбоях.</li>
         <li><strong>Платёжная система Google Play</strong> — только в версии из Google Play, чтобы купить Шифтик PRO.</li>
       </ul>
+      <p>На iPhone:</p>
+      <ul>
+        <li><strong>Будильники</strong> — чтобы перед сменой звонил системный будильник, в том числе в беззвучном режиме и при включённом «Фокусе».</li>
+        <li><strong>Уведомления</strong> (срочные) — для напоминаний накануне вечером.</li>
+      </ul>
+      <p>Выключить их можно в «Настройках» iPhone → «Приложения» → Шифтик. Версия для iPhone выходит в сеть только для отправки отчётов о сбоях, если вы их разрешили.</p>
       <p>Приложение не запрашивает доступ к местоположению, контактам, календарю, камере, микрофону, фото и файлам.</p>
 
       <h2>6. Чего мы не делаем</h2>
@@ -201,12 +221,12 @@
 
       <h2>7. Сколько хранятся данные и как их удалить</h2>
       <ul>
-        <li><strong>Данные на устройстве</strong> хранятся, пока вы их не удалите. В приложении можно изменить или вернуть по графику отдельные дни, удалить ставки и убрать типы смен. Чтобы удалить всё, очистите данные приложения в настройках Android («Приложения» → Шифтик → «Хранилище» → «Очистить данные») или удалите приложение. Сохранённые и отправленные файлы остаются там, где они есть. Резервные копии Android в аккаунте Google хранятся и удаляются по правилам Google; управлять ими можно в аккаунте Google.</li>
-        <li><strong>Отчёты о сбоях</strong> (версия из Google Play) удаляются автоматически через 90 дней. Попросить удалить их раньше можно по электронной почте. В отчётах только случайные идентификаторы, они не связаны с вашим именем, поэтому найти отчёты именно с вашего устройства мы можем не суметь.</li>
+        <li><strong>Данные на устройстве</strong> хранятся, пока вы их не удалите. В приложении можно изменить или вернуть по графику отдельные дни, удалить ставки и убрать типы смен. Чтобы удалить всё на Android, очистите данные приложения в настройках Android («Приложения» → Шифтик → «Хранилище» → «Очистить данные») или удалите приложение. На iPhone удалите приложение (нажмите и удерживайте значок → «Удалить приложение» → «Удалить приложение»); вместе с ним удалятся и данные виджета. Сохранённые и отправленные файлы остаются там, где они есть. Резервные копии Android в аккаунте Google хранятся и удаляются по правилам Google; управлять ими можно в аккаунте Google. Копии в iCloud хранятся и удаляются по правилам Apple; управлять ими можно в «Настройках» iPhone.</li>
+        <li><strong>Отчёты о сбоях</strong> (версии из Google Play и App Store) удаляются автоматически через 90 дней. Попросить удалить их раньше можно по электронной почте. В отчётах только случайные идентификаторы, они не связаны с вашим именем, поэтому найти отчёты именно с вашего устройства мы можем не суметь.</li>
       </ul>
 
       <h2>8. Безопасность</h2>
-      <p>Данные на устройстве хранятся в закрытом хранилище приложения под защитой Android. Отчёты о сбоях передаются по зашифрованному соединению (HTTPS). Наш доступ к консоли отчётов защищён двухфакторной аутентификацией. Рекомендуем установить блокировку экрана на телефоне: любой, кто может его разблокировать, может открыть приложение и увидеть ваш график и заработок.</p>
+      <p>Данные на устройстве хранятся в закрытом хранилище приложения под защитой Android или iOS. Отчёты о сбоях передаются по зашифрованному соединению (HTTPS). Наш доступ к консоли отчётов защищён двухфакторной аутентификацией. Рекомендуем установить блокировку экрана на телефоне: любой, кто может его разблокировать, может открыть приложение и увидеть ваш график и заработок.</p>
 
       <h2>9. Дети</h2>
       <p>Приложение предназначено для взрослых, которые работают по сменам, и не рассчитано на детей младше 13 лет. Мы сознательно не собираем персональные данные детей.</p>
